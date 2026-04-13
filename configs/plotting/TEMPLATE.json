@@ -1,0 +1,34 @@
+{
+    "default_settings" : {
+        "sigma" : null,
+        "baseline_deg" : null,
+        "baseline_window_size" : null,
+        "bin_factor" : null,
+        "offset_center_freq" : null,
+        "truncate_measurements" : null,
+        "clip_freq_ends" : null,
+        "plot_evolution" : null,
+        "change_title" : null
+
+    },
+    "testing_settings" : {
+        "offset_center_freq" : {
+            "offset" : null
+        },
+        "truncate_measurements" : {
+            "start_index" : null,
+            "end_index" : null
+        },
+        "clip_freq_ends" : {
+            "width" : null
+        },
+        "plot_evolution" : {
+            "step" : null,
+            "fps" : null,
+            "ani_only" : null
+        },
+        "change_title" : {
+            "title" : null
+        }
+    }
+}

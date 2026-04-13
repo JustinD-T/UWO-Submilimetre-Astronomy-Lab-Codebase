@@ -1,0 +1,2 @@
+old_data/** filter=lfs diff=lfs merge=lfs -text
+compressed_data/** filter=lfs diff=lfs merge=lfs -text

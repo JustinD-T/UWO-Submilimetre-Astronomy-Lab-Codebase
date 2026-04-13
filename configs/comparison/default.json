@@ -1,0 +1,24 @@
+{
+    "default_settings" : {
+        "sigma" : 2.5e6,
+        "baseline_deg" : 3,
+        "baseline_window_size" : 1,
+        "bin_factor" : 15,
+        "offset_center_freq" : false,
+        "truncate_measurements" : false,
+        "clip_freq_ends" : true,
+        "normalize" : true
+    },
+    "testing_settings" : {
+        "offset_center_freq" : {
+            "offset" : null
+        },
+        "truncate_measurements" : {
+            "start_index" : null,
+            "end_index" : null
+        },
+        "clip_freq_ends" : {
+            "width" : 1.5e6
+        }
+    }
+}
