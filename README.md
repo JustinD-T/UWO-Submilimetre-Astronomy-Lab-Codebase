@@ -18,6 +18,9 @@ The experiment previously targeted the **J=3→2 rotational transition of Carbon
 
 ```
 .
+├── compressed_data # Contains compressed /data folder
+|   ├── data.7z.00x # Partioned 7z compressed data folder
+|
 ├── src/                    # All source code
 │   ├── communication/      # Instrument drivers and data acquisition
 │   ├── analysis/           # Data processing, visualization, simulation
@@ -28,7 +31,7 @@ The experiment previously targeted the **J=3→2 rotational transition of Carbon
 │   ├── comparison/         # Configs for the Comparison analysis tool
 │   └── plotting/           # Configs for the Graphing analysis tool
 │
-├── data/                   # Processed experimental data (locally stored)
+├── data/                   # Processed experimental data (git ignored)
 │   └── <timestamp>_<user>_<desc>/
 │       ├── <timestamp>.csv         # Raw log file
 │       └── data/                   # Pre-processed numpy arrays
@@ -38,12 +41,17 @@ The experiment previously targeted the **J=3→2 rotational transition of Carbon
 │           └── metadata.json
 |
 ├── documentation/
-│   ├── Domagala-Tang, Justin_SE Final Report.pdf
-│   ├── JDT_Interim_Report.pdf
-│   ├── Lab_Calculations.pdf
-│   ├── Quantum coherence and the invisible Universe_Subradiance as a Dark Matter Mechanism.pdf
+│   ├── figures & diagrams
+│   |   ├── Gas Cell Diagram.drawio.svg
+│   |   ├── RF Chain Digram.svg
+|   |
+│   ├── reports
+│   |   ├── Domagala-Tang, Justin_SE Final Report.pdf
+│   |   ├── JDT_Interim_Report.pdf
+│   |   ├── Lab_Calculations.pdf
+│   |   ├── Quantum coherence and the invisible Universe_Subradiance as a Dark Matter Mechanism.pdf
+│   |   └── SE Report Presentation - Justin DT.pdf
 │   ├── README.md
-│   └── SE Report Presentation - Justin DT.pdf
 |
 ├── experiments/            # Experiment-level records (figures, notes, config)
 │   └── <timestamp>_<user>_<desc>/
@@ -60,11 +68,12 @@ The experiment previously targeted the **J=3→2 rotational transition of Carbon
 │   ├── P0_Shutdown_Protocol.md
 │   ├── P1_CH3CN_Detection.md
 │   ├── P1I_CH3CN_Detection_Endcap.md
+│   ├── P1II_CH3CN_Detection_Heating.md
 │   ├── P2_CO_Detection.md
 │   ├── P3_Vaccum_Stability.md
 │   └── P4_Incident_Signal_Classification.md
 │
-├── old_data/               # Legacy data from previous experimental iterations, zipped to .7z
+├── old_data/               # Legacy data from previous experimental iterations, zipped to .7z and partitioned
 │   ├── ExperimentLogs/     # Raw CSVs and pickled arrays from older runs
 │   └── Experiments/        # Organized older experiment folders with figures
 │
@@ -105,6 +114,7 @@ All experimental procedures are in `/procedures/`. Always consult the relevant p
 | P0   | Shutdown Protocol                  |
 | P1   | CH₃CN (Acetonitrile) Detection     |
 | P1I  | CH₃CN Detection (Endcap variant)   |
+| P1II | CH₃CN Detection (Heating variant)  |
 | P2   | CO Detection                       |
 | P3   | Vacuum Stability Test              |
 | P4   | Incident Signal Classification     |
