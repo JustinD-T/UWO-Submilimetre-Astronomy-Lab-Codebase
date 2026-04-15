@@ -14,6 +14,8 @@ Step-by-step lab procedures for all experimental operations. These are the autho
 | `P2_CO_Detection.md` | P2 | Carbon Monoxide (CO) thermal emission detection |
 | `P3_Vaccum_Stability.md` | P3 | Vacuum chamber stability and leak testing |
 | `P4_Incident_Signal_Classification.md` | P4 | Classification and characterization of the incident RF beam |
+| `P4_Gas_Cell_Refitting.md` | P5 | Refitting and cleaning of the gas cell. |
+
 
 ---
 
@@ -25,6 +27,7 @@ Procedures are numbered to reflect the logical sequence of operations:
 - **P1 / P1I / P2** are the primary detection experiments (gas-specific).
 - **P3** is a diagnostic/setup procedure run to confirm chamber integrity before any gas is introduced.
 - **P4** is a characterization procedure for the incident signal, useful when reconfiguring the RF chain or after any hardware change.
+- **P5** is a cleaning procedure for the gas cell, useful when vacuum stability degrades.
 
 ---
 

@@ -1,1 +1,4 @@
 data
+# If github LFS becomes full, uncomment the following line to stop tracking compressed data, and re-commit data
+# compressed_data
+old_data
