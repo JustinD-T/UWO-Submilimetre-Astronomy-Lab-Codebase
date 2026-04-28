@@ -8,4 +8,4 @@
 Procedure for determining the vacuum stability of the gas cell.
 
 ### Procedure
-1. 
+1. Conduct P1 fully, then simply look at the pressure logs over time.
